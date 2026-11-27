@@ -1,0 +1,686 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dra. Débora Cardoso | Estética Orofacial Integrada</title>
+<meta name="description" content="Cirurgiã-dentista com foco em Estética Orofacial Integrada: sorriso e face em harmonia. CRO-RJ 58914.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F6F4F1; --surface:#FFFFFF; --surface-2:#ECE7E2; --ink:#1E1C1B; --ink-2:#5F5852;
+  --accent:#8E5A4C; --accent-soft:#EBDAD3; --line:#D9D2CB; --gold:#B39B72;
+  --band:#1E1C1B; --on-band:#F6F4F1; --on-band-2:#BEB6AF; --wa:#2F5D4A;
+  --serif:"Bodoni Moda", "Didot", "Bodoni 72", Georgia, serif;
+  --sans:"Jost", "Futura", "Avenir Next", system-ui, sans-serif;
+  color-scheme: light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#151413; --surface:#1E1C1B; --surface-2:#272422; --ink:#F2EEEA; --ink-2:#B9B1AA;
+    --accent:#E0AE9F; --accent-soft:#3A2B27; --line:#3A3532; --gold:#C9B28A;
+    --band:#0E0D0C; --on-band:#F2EEEA; --on-band-2:#ADA49C; --wa:#3E7A60;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#151413; --surface:#1E1C1B; --surface-2:#272422; --ink:#F2EEEA; --ink-2:#B9B1AA;
+  --accent:#E0AE9F; --accent-soft:#3A2B27; --line:#3A3532; --gold:#C9B28A;
+  --band:#0E0D0C; --on-band:#F2EEEA; --on-band-2:#ADA49C; --wa:#3E7A60;
+  color-scheme: dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth; scroll-padding-top:calc(env(safe-area-inset-top,0px) + 88px)}
+body{margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); font-weight:400; font-size:1.0625rem; line-height:1.65; -webkit-font-smoothing:antialiased; overflow-x:hidden}
+img{max-width:100%}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent); outline-offset:3px; border-radius:6px}
+.wrap{width:min(1180px, 100% - 2.5rem); margin-inline:auto}
+h1,h2,h3{font-family:var(--serif); font-weight:400; line-height:1.08; margin:0; letter-spacing:-.01em}
+h2{font-size:clamp(2.1rem, 4.4vw, 3.4rem)}
+em{font-style:italic; color:var(--accent)}
+.kicker{display:inline-flex; align-items:center; gap:.6rem; font-size:.95rem; color:var(--ink-2); margin-bottom:1.1rem}
+.kicker svg{width:14px; height:14px; color:var(--gold)}
+.lead{color:var(--ink-2); max-width:56ch}
+
+/* Buttons */
+.btn{display:inline-flex; align-items:center; gap:.6rem; min-height:48px; padding:.8rem 1.5rem; border-radius:999px; font:500 1rem/1 var(--sans); text-decoration:none; border:1px solid transparent; cursor:pointer; transition:transform .25s ease, background .25s ease, color .25s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-ink{background:var(--ink); color:var(--bg)}
+.btn-line{border-color:var(--line); color:var(--ink); background:transparent}
+.btn-line:hover{border-color:var(--ink)}
+.btn svg{width:18px; height:18px; flex:none}
+
+/* Header */
+header{position:sticky; top:env(safe-area-inset-top,0px); z-index:20; background:color-mix(in srgb, var(--bg) 86%, transparent); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); border-bottom:1px solid transparent; transition:border-color .3s}
+body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-inset-top,0px); z-index:21; background:color-mix(in srgb, var(--bg) 86%, transparent); backdrop-filter:blur(14px)}
+header.scrolled{border-bottom-color:var(--line)}
+.nav{display:flex; align-items:center; justify-content:space-between; gap:1.5rem; height:80px}
+.brand{display:flex; align-items:center; gap:.85rem; text-decoration:none}
+.brand svg{width:34px; height:52px; color:var(--gold)}
+.brand-name{font-family:var(--serif); font-size:1.2rem; line-height:1.1}
+.brand-role{display:block; font-family:var(--sans); font-size:.8rem; color:var(--ink-2); letter-spacing:.02em}
+.nav-links{display:flex; gap:2rem; list-style:none; margin:0; padding:0}
+.nav-links a{text-decoration:none; font-size:.98rem; position:relative; padding:.4rem 0}
+.nav-links a::after{content:""; position:absolute; left:0; right:0; bottom:0; height:1px; background:var(--ink); transform:scaleX(0); transform-origin:left; transition:transform .3s}
+.nav-links a:hover::after{transform:scaleX(1)}
+.menu-btn{display:none; width:48px; height:48px; border-radius:50%; border:1px solid var(--line); background:transparent; color:var(--ink); cursor:pointer}
+.menu-btn svg{width:20px; height:20px}
+
+/* Hero */
+.hero{position:relative; padding:clamp(2.5rem, 6vw, 5rem) 0 clamp(3rem, 7vw, 6rem)}
+.hero-grid{display:grid; grid-template-columns:1.05fr .95fr; gap:clamp(2rem, 5vw, 5rem); align-items:center}
+.hero h1{font-size:clamp(2.8rem, 6.6vw, 5.6rem); margin-bottom:1.5rem}
+.hero h1 .line{display:block; overflow:hidden}
+.hero h1 .line > span{display:block; transform:translateY(105%); animation:rise 1s cubic-bezier(.2,.7,.1,1) forwards}
+.hero h1 .line:nth-child(2) > span{animation-delay:.12s}
+.hero h1 .line:nth-child(3) > span{animation-delay:.24s}
+@keyframes rise{to{transform:translateY(0)}}
+.fade-in{opacity:0; animation:fade .9s ease forwards; animation-delay:.5s}
+@keyframes fade{to{opacity:1}}
+.hero-actions{display:flex; flex-wrap:wrap; gap:.8rem; margin:2rem 0 2.2rem}
+.chips{display:flex; flex-wrap:wrap; gap:.6rem; list-style:none; margin:0; padding:0}
+.chips li{padding:.45rem 1rem; border:1px solid var(--line); border-radius:999px; font-size:.92rem; color:var(--ink-2)}
+
+.hero-art{position:relative; aspect-ratio:4/5; max-width:470px; margin-inline:auto; width:100%}
+.orbit{position:absolute; inset:-9% -12% auto auto; width:78%; aspect-ratio:1; border:1px solid var(--line); border-radius:50%; animation:spin 26s linear infinite}
+.orbit::before{content:""; position:absolute; top:50%; left:-6px; width:11px; height:11px; border-radius:50%; background:var(--accent); box-shadow:0 0 0 5px var(--accent-soft)}
+.orbit.two{inset:auto auto -7% -10%; width:46%; animation-duration:18s; animation-direction:reverse}
+.orbit.two::before{background:var(--gold); top:-5px; left:50%}
+@keyframes spin{to{transform:rotate(360deg)}}
+.arch{position:absolute; inset:0; border-radius:999px 999px 28px 28px; overflow:hidden; background:var(--surface-2); isolation:isolate}
+.blob{position:absolute; filter:blur(2px); opacity:.95; animation:morph 14s ease-in-out infinite}
+.blob.a{width:85%; height:62%; left:-12%; top:10%; background:radial-gradient(circle at 40% 40%, var(--accent-soft), transparent 70%); border-radius:58% 42% 55% 45% / 50% 60% 40% 50%}
+.blob.b{width:70%; height:55%; right:-18%; bottom:6%; background:radial-gradient(circle at 50% 50%, color-mix(in srgb, var(--gold) 38%, transparent), transparent 70%); border-radius:45% 55% 40% 60% / 55% 45% 60% 40%; animation-delay:-5s}
+@keyframes morph{
+  0%,100%{border-radius:58% 42% 55% 45% / 50% 60% 40% 50%; transform:translate(0,0) rotate(0)}
+  33%{border-radius:40% 60% 45% 55% / 60% 40% 55% 45%; transform:translate(6%,-4%) rotate(12deg)}
+  66%{border-radius:52% 48% 62% 38% / 42% 58% 46% 54%; transform:translate(-4%,5%) rotate(-8deg)}
+}
+.arch-mono{position:absolute; inset:0; display:grid; place-items:center; color:var(--gold); opacity:.5}
+.arch-photo{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 8%; z-index:1}
+.arch-mono svg{width:46%; height:auto}
+.photo-note{position:absolute; left:50%; bottom:1.4rem; transform:translateX(-50%); font-size:.82rem; color:var(--ink-2); background:var(--surface); padding:.4rem .9rem; border-radius:999px; white-space:nowrap}
+.sparkle{position:absolute; color:var(--gold); animation:twinkle 3.6s ease-in-out infinite}
+.sparkle svg{width:100%; height:100%}
+.sparkle.s1{width:26px; height:26px; top:14%; right:-4%}
+.sparkle.s2{width:16px; height:16px; top:48%; left:-6%; animation-delay:-1.2s}
+.sparkle.s3{width:20px; height:20px; bottom:16%; right:8%; animation-delay:-2.4s}
+@keyframes twinkle{0%,100%{transform:scale(.6) rotate(0); opacity:.4} 50%{transform:scale(1) rotate(45deg); opacity:1}}
+.badge{position:absolute; left:-8%; bottom:12%; background:var(--surface); border:1px solid var(--line); border-radius:18px; padding:.9rem 1.1rem; box-shadow:0 18px 40px -24px rgba(30,28,27,.35); animation:float 6s ease-in-out infinite}
+.badge strong{display:block; font-family:var(--serif); font-weight:400; font-size:1.15rem}
+.badge span{font-size:.85rem; color:var(--ink-2)}
+@keyframes float{0%,100%{transform:translateY(0)} 50%{transform:translateY(-10px)}}
+
+/* Sections */
+section{padding:clamp(4rem, 9vw, 7.5rem) 0}
+.alt{background:var(--surface)}
+.reveal{opacity:0; transform:translateY(28px); transition:opacity .9s ease, transform .9s cubic-bezier(.2,.7,.1,1)}
+.reveal.in{opacity:1; transform:none}
+
+/* About */
+.about-grid{display:grid; grid-template-columns:.9fr 1.1fr; gap:clamp(2rem, 6vw, 6rem); align-items:center}
+.about-art{position:relative; aspect-ratio:4/5; border-radius:28px 160px 28px 28px; background:var(--surface-2); overflow:hidden; display:grid; place-items:center}
+.about-art .ring{position:absolute; width:120%; aspect-ratio:1; border:1px solid var(--line); border-radius:50%; animation:spin 40s linear infinite}
+.about-art .ring.r2{width:85%}
+.about-art .ring.r3{width:50%}
+.about-art img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 25%; z-index:1}
+.about-art p{position:absolute; z-index:2; left:1rem; right:1rem; bottom:1rem; margin:0; font-family:var(--serif); font-size:clamp(1.15rem, 1.8vw, 1.4rem); line-height:1.3; padding:1rem 1.2rem; border-radius:18px; background:color-mix(in srgb, var(--surface) 88%, transparent); backdrop-filter:blur(8px)}
+.about-text p{color:var(--ink-2); margin:0 0 1.1rem}
+.creds{display:grid; grid-template-columns:repeat(3, 1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:20px; overflow:hidden; margin-top:2rem}
+.creds div{background:var(--bg); padding:1.2rem}
+.alt .creds div{background:var(--surface)}
+.creds strong{display:block; font-family:var(--serif); font-weight:400; font-size:1.2rem; line-height:1.2; margin-bottom:.3rem}
+.creds span{font-size:.88rem; color:var(--ink-2)}
+
+/* Treatments cards */
+.head-row{display:flex; justify-content:space-between; align-items:end; gap:2rem; flex-wrap:wrap; margin-bottom:3rem}
+.head-row .lead{max-width:40ch; margin:0}
+.cards{display:grid; grid-template-columns:repeat(4, 1fr); gap:1.1rem}
+.card{position:relative; display:flex; flex-direction:column; border:1px solid var(--line); border-radius:24px; padding:.6rem; background:var(--bg); text-decoration:none; transition:transform .4s ease, border-color .4s}
+.card:hover{transform:translateY(-6px); border-color:var(--ink-2)}
+.card-art{aspect-ratio:4/5; border-radius:18px; display:grid; place-items:center; background:var(--surface-2); overflow:hidden; position:relative}
+.card-art::before{content:""; position:absolute; inset:18%; border-radius:50%; background:radial-gradient(circle, var(--accent-soft), transparent 70%); transition:transform .6s ease}
+.card:hover .card-art::before{transform:scale(1.35)}
+.card-art svg{position:relative; width:42%; height:42%; color:var(--ink); stroke-width:1}
+.card-art img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:1; transition:transform .9s cubic-bezier(.2,.7,.1,1)}
+.card:hover .card-art img{transform:scale(1.06)}
+.card-body{padding:1.1rem .7rem .8rem}
+.card h3{font-size:1.5rem; margin-bottom:.45rem}
+.card p{margin:0; color:var(--ink-2); font-size:.95rem; line-height:1.55}
+.card .more{margin-top:1rem; font-size:.92rem; font-weight:500; color:var(--accent)}
+
+/* Tabs */
+.center{text-align:center}
+.center .lead{margin-inline:auto}
+.tabs{position:relative; display:grid; grid-template-columns:repeat(4, 1fr); gap:.25rem; max-width:860px; margin:2.5rem auto 2rem; padding:.4rem; background:var(--surface-2); border-radius:999px}
+.tab-indicator{position:absolute; top:.4rem; bottom:.4rem; left:.4rem; border-radius:999px; background:var(--ink); transition:transform .5s cubic-bezier(.6,.0,.2,1), width .5s cubic-bezier(.6,.0,.2,1)}
+.tab{position:relative; z-index:1; min-height:52px; border:0; background:transparent; border-radius:999px; font-family:var(--serif); font-size:1.15rem; color:var(--ink); cursor:pointer; transition:color .4s}
+.tab[aria-selected="true"]{color:var(--bg)}
+.panel{display:grid; grid-template-columns:.85fr 1.15fr; gap:clamp(1.5rem, 4vw, 3.5rem); border:1px solid var(--line); border-radius:32px; padding:clamp(1.25rem, 3vw, 2.5rem); background:var(--surface)}
+.panel-art{position:relative; border-radius:24px; background:var(--surface-2); min-height:320px; overflow:hidden; display:grid; place-items:center}
+.panel-art img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:1}
+.panel-art img.swap{animation:swap .6s ease}
+.panel-art .halo{position:absolute; width:70%; aspect-ratio:1; border-radius:50%; background:radial-gradient(circle, var(--accent-soft), transparent 68%); animation:breathe 6s ease-in-out infinite}
+@keyframes breathe{0%,100%{transform:scale(.9)} 50%{transform:scale(1.1)}}
+.panel-body h3{font-size:clamp(1.8rem, 3vw, 2.5rem); margin-bottom:.8rem}
+.panel-body > p{color:var(--ink-2); margin:0 0 1.4rem}
+.panel-list{display:flex; flex-wrap:wrap; gap:.5rem; list-style:none; padding:0; margin:0 0 1.6rem}
+.panel-list li{font-size:.9rem; padding:.4rem .9rem; border-radius:999px; background:var(--accent-soft); color:var(--ink)}
+.panel-steps{list-style:none; padding:0; margin:0 0 1.8rem; display:grid; gap:.9rem}
+.panel-steps li{display:grid; grid-template-columns:auto 1fr; gap:.9rem; color:var(--ink-2); font-size:.97rem}
+.panel-steps b{font-family:var(--serif); font-weight:400; color:var(--ink); font-size:1.05rem}
+.swap{animation:swap .55s ease}
+@keyframes swap{from{opacity:0; transform:translateY(12px)} to{opacity:1; transform:none}}
+
+/* Before / after */
+.ba-grid{display:grid; grid-template-columns:1fr 1fr; gap:clamp(2rem, 5vw, 5rem); align-items:center}
+.ba{position:relative; aspect-ratio:900/983; max-width:520px; width:100%; justify-self:center; border-radius:28px; overflow:hidden; user-select:none; --pos:50%; border:1px solid var(--line)}
+.ba-layer{position:absolute; inset:0; display:grid; place-items:center}
+.ba-before{background:linear-gradient(160deg, var(--surface-2), color-mix(in srgb, var(--surface-2) 70%, var(--ink-2)))}
+.ba-after{background:linear-gradient(160deg, var(--accent-soft), var(--surface)); clip-path:inset(0 0 0 var(--pos))}
+.ba-layer span{font-family:var(--serif); font-size:1.4rem; color:var(--ink); opacity:.55}
+.ba-layer img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; pointer-events:none}
+.ba-tag{position:absolute; top:1rem; padding:.35rem .9rem; border-radius:999px; font-size:.85rem; background:var(--surface); color:var(--ink); z-index:2}
+.ba-tag.l{left:1rem} .ba-tag.r{right:1rem}
+.ba-handle{position:absolute; top:0; bottom:0; left:var(--pos); width:2px; background:var(--surface); transform:translateX(-1px); pointer-events:none; z-index:2}
+.ba-handle::after{content:""; position:absolute; top:50%; left:50%; width:48px; height:48px; transform:translate(-50%,-50%); border-radius:50%; background:var(--surface); box-shadow:0 8px 24px -10px rgba(0,0,0,.4); background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235F5852' stroke-width='1.5'%3E%3Cpath d='M9 6l-6 6 6 6M15 6l6 6-6 6'/%3E%3C/svg%3E"); background-size:22px; background-repeat:no-repeat; background-position:center}
+.ba input{position:absolute; inset:0; width:100%; height:100%; opacity:0; cursor:ew-resize; margin:0; z-index:3}
+.ba input:focus-visible ~ .ba-handle::after{outline:2px solid var(--accent); outline-offset:3px}
+.fine{font-size:.85rem; color:var(--ink-2); margin-top:1rem}
+
+/* Depoimentos */
+.fb-row{display:grid; grid-auto-flow:column; grid-auto-columns:minmax(220px, 1fr); gap:1.25rem; overflow-x:auto; scroll-snap-type:x mandatory; padding:1rem .25rem 1.5rem; margin-top:2.5rem}
+.fb{scroll-snap-align:start; margin:0; border-radius:28px; padding:.5rem; background:var(--surface); border:1px solid var(--line); animation:float 7s ease-in-out infinite}
+.fb:nth-child(2){animation-delay:-1.8s} .fb:nth-child(3){animation-delay:-3.6s} .fb:nth-child(4){animation-delay:-5.4s}
+.fb img{display:block; width:100%; aspect-ratio:9/16; object-fit:cover; border-radius:22px}
+
+/* Process */
+.process-grid{display:grid; grid-template-columns:.9fr 1.1fr; gap:clamp(2rem, 6vw, 6rem)}
+.process-grid .sticky{position:sticky; top:120px; align-self:start}
+.steps{list-style:none; margin:0; padding:0; position:relative}
+.steps::before{content:""; position:absolute; left:27px; top:28px; bottom:28px; width:1px; background:var(--line)}
+.steps .progress{position:absolute; left:27px; top:28px; width:1px; height:0; background:var(--accent); transition:height .2s linear}
+.steps li{position:relative; display:grid; grid-template-columns:56px 1fr; gap:1.4rem; padding-bottom:2.6rem}
+.steps li:last-child{padding-bottom:0}
+.step-n{width:56px; height:56px; border-radius:50%; border:1px solid var(--line); display:grid; place-items:center; font-family:var(--serif); font-size:1.2rem; background:var(--bg); position:relative; z-index:1; transition:background .4s, color .4s, border-color .4s}
+.steps li.active .step-n{background:var(--ink); color:var(--bg); border-color:var(--ink)}
+.steps h3{font-size:1.6rem; margin:.6rem 0 .4rem}
+.steps p{margin:0; color:var(--ink-2)}
+
+/* Differentials (dark band) */
+.band{background:var(--band); color:var(--on-band); border-radius:40px; margin-inline:clamp(.75rem, 2vw, 1.5rem); position:relative; overflow:hidden}
+.band .lead{color:var(--on-band-2)}
+.band em{color:#E0AE9F}
+.band .kicker{color:var(--on-band-2)}
+.diffs{list-style:none; margin:3rem 0 0; padding:0; border-top:1px solid rgba(255,255,255,.14)}
+.diffs li{display:grid; grid-template-columns:auto 1fr; gap:1.4rem; align-items:baseline; padding:1.5rem 0; border-bottom:1px solid rgba(255,255,255,.14); transition:padding .4s}
+.diffs li:hover{padding-left:.8rem}
+.diffs svg{width:16px; height:16px; color:#C9B28A; transform:translateY(2px)}
+.diffs strong{display:block; font-family:var(--serif); font-weight:400; font-size:clamp(1.35rem, 2.4vw, 1.9rem); line-height:1.2}
+.diffs span{color:var(--on-band-2); font-size:.97rem}
+.band-orbit{position:absolute; right:-160px; top:-160px; width:520px; aspect-ratio:1; border:1px solid rgba(255,255,255,.12); border-radius:50%; animation:spin 50s linear infinite}
+.band-orbit::before{content:""; position:absolute; left:50%; bottom:-5px; width:10px; height:10px; border-radius:50%; background:#C9B28A}
+.band-quote{margin-top:3rem; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:1.5rem}
+.band-quote p{font-family:var(--serif); font-size:clamp(1.3rem, 2.2vw, 1.7rem); margin:0; max-width:30ch; line-height:1.3}
+.band .btn-ink{background:var(--on-band); color:#1E1C1B}
+
+/* FAQ */
+.faq-grid{display:grid; grid-template-columns:.8fr 1.2fr; gap:clamp(2rem, 6vw, 6rem)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:first-child{border-top:1px solid var(--line)}
+.faq summary{list-style:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:1rem; padding:1.4rem 0; font-family:var(--serif); font-size:1.3rem; min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.plus{flex:none; width:36px; height:36px; border-radius:50%; border:1px solid var(--line); display:grid; place-items:center; transition:transform .4s, background .4s}
+.plus svg{width:14px; height:14px}
+.faq details[open] .plus{transform:rotate(45deg); background:var(--accent-soft)}
+.faq .answer{overflow:hidden}
+.faq .answer p{margin:0 0 1.4rem; color:var(--ink-2); max-width:62ch}
+
+/* CTA + footer */
+.cta{text-align:center; position:relative; overflow:hidden}
+.cta h2{font-size:clamp(2.4rem, 5.4vw, 4.4rem); max-width:16ch; margin:0 auto 1.2rem}
+.cta .lead{margin:0 auto 2.2rem}
+.cta .sparkle.s1{top:20%; left:12%; right:auto}
+.cta .sparkle.s3{bottom:22%; right:14%}
+footer{border-top:1px solid var(--line); padding:2.5rem 0 3rem; font-size:.92rem; color:var(--ink-2)}
+.foot{display:flex; flex-wrap:wrap; justify-content:space-between; gap:1.5rem; align-items:center}
+.foot a{text-decoration:none}
+.foot a:hover{color:var(--ink)}
+
+/* Floating WhatsApp */
+.wa-float{position:fixed; right:1.25rem; bottom:calc(1.25rem + env(safe-area-inset-bottom,0px)); z-index:30; display:inline-flex; align-items:center; gap:.6rem; min-height:56px; padding:.9rem 1.3rem; border-radius:999px; background:var(--wa); color:#fff; text-decoration:none; font-weight:500; box-shadow:0 16px 36px -14px rgba(0,0,0,.45); transition:transform .3s}
+.wa-float:hover{transform:translateY(-3px)}
+.wa-float svg{width:22px; height:22px}
+.wa-float::before{content:""; position:absolute; inset:0; border-radius:inherit; border:2px solid var(--wa); animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{from{transform:scale(1); opacity:.7} to{transform:scale(1.25); opacity:0}}
+
+/* Responsive */
+@media (max-width: 980px){
+  .cards{grid-template-columns:repeat(2, 1fr)}
+  .hero-grid, .about-grid, .ba-grid, .process-grid, .faq-grid, .panel{grid-template-columns:1fr}
+  .process-grid .sticky{position:static}
+  .hero-art{max-width:400px}
+  .panel-art{min-height:220px}
+}
+@media (max-width: 820px){
+  .nav-links, .nav .btn-ink{display:none}
+  .menu-btn{display:grid; place-items:center}
+  .nav-links.open{display:flex; flex-direction:column; gap:0; position:absolute; top:80px; left:0; right:0; background:var(--bg); border-bottom:1px solid var(--line); padding:.5rem 1.25rem 1.25rem}
+  .nav-links.open a{display:block; padding:.9rem 0; border-bottom:1px solid var(--line)}
+  .tabs{grid-template-columns:repeat(2, 1fr); border-radius:28px}
+  .tab-indicator{display:none}
+  .tab[aria-selected="true"]{background:var(--ink)}
+  .creds{grid-template-columns:1fr}
+  .badge{left:0}
+}
+@media (max-width: 520px){
+  .cards{grid-template-columns:1fr}
+  .wa-float span{display:none}
+  .wa-float{padding:.9rem}
+  .orbit{inset:-6% -4% auto auto}
+}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.001ms !important; animation-iteration-count:1 !important; transition-duration:.001ms !important}
+  html{scroll-behavior:auto}
+  .reveal{opacity:1; transform:none}
+  .hero h1 .line > span{transform:none}
+  .fade-in{opacity:1}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="star" viewBox="0 0 24 24"><path d="M12 1c.6 5.6 4.4 9.4 11 11-6.6 1.6-10.4 5.4-11 11-.6-5.6-4.4-9.4-11-11 6.6-1.6 10.4-5.4 11-11z" fill="currentColor"/></symbol>
+    <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.2.2 1.9 2.9 4.5 4 1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></symbol>
+    <symbol id="mono" viewBox="0 0 120 190">
+      <rect x="4" y="4" width="112" height="182" rx="56" fill="none" stroke="currentColor" stroke-width="2.5"/>
+      <text x="40" y="104" font-family="Bodoni Moda, Didot, Georgia, serif" font-size="64" fill="currentColor" text-anchor="middle">D</text>
+      <text x="72" y="140" font-family="Bodoni Moda, Didot, Georgia, serif" font-size="64" fill="currentColor" text-anchor="middle">C</text>
+      <path d="M98 128c.3 2.7 2.1 4.5 5.3 5.3-3.2.8-5 2.6-5.3 5.3-.3-2.7-2.1-4.5-5.3-5.3 3.2-.8 5-2.6 5.3-5.3z" fill="currentColor"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header id="topo">
+  <div class="wrap nav">
+    <a class="brand" href="#inicio" aria-label="Dra. Débora Cardoso, início">
+      <svg aria-hidden="true"><use href="#mono"/></svg>
+      <span class="brand-name">Débora Cardoso<span class="brand-role">Cirurgiã-dentista</span></span>
+    </a>
+    <ul class="nav-links" id="menu">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#tratamentos">Tratamentos</a></li>
+      <li><a href="#como-funciona">Como funciona</a></li>
+      <li><a href="#duvidas">Dúvidas</a></li>
+    </ul>
+    <a class="btn btn-ink js-wa" href="#" data-msg="Olá, Dra. Débora! Gostaria de agendar uma avaliação.">Agendar avaliação</a>
+    <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="kicker fade-in"><svg aria-hidden="true"><use href="#star"/></svg>Estética orofacial integrada na Ilha do Governador, RJ</p>
+        <h1>
+          <span class="line"><span>Sorriso e face</span></span>
+          <span class="line"><span><em>em harmonia,</em></span></span>
+          <span class="line"><span>do seu jeito.</span></span>
+        </h1>
+        <p class="lead fade-in">Tratamentos que olham para o rosto como um todo: lábios, expressão e sorriso planejados juntos, para um resultado natural que continua parecendo você.</p>
+        <div class="hero-actions fade-in">
+          <a class="btn btn-ink js-wa" href="#" data-msg="Olá, Dra. Débora! Gostaria de agendar uma avaliação.">
+            <svg aria-hidden="true"><use href="#wa"/></svg>Agendar pelo WhatsApp
+          </a>
+          <a class="btn btn-line" href="#tratamentos">Ver tratamentos</a>
+        </div>
+        <ul class="chips fade-in" aria-label="Áreas de cuidado">
+          <li>Sorriso</li><li>Lábios</li><li>Expressão</li><li>Face</li>
+        </ul>
+      </div>
+
+      <div class="hero-art fade-in">
+        <div class="orbit" aria-hidden="true"></div>
+        <div class="orbit two" aria-hidden="true"></div>
+        <div class="arch">
+          <div class="blob a" aria-hidden="true"></div>
+          <div class="blob b" aria-hidden="true"></div>
+          <div class="arch-mono" aria-hidden="true"><svg><use href="#mono"/></svg></div>
+          <img class="arch-photo" src="assets/img/hero.jpg" alt="Dra. Débora Cardoso de blazer branco">
+        </div>
+        <span class="sparkle s1" aria-hidden="true"><svg><use href="#star"/></svg></span>
+        <span class="sparkle s2" aria-hidden="true"><svg><use href="#star"/></svg></span>
+        <span class="sparkle s3" aria-hidden="true"><svg><use href="#star"/></svg></span>
+        <div class="badge"><strong>CRO-RJ 58914</strong><span>Cirurgiã-dentista</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="alt" id="sobre">
+    <div class="wrap about-grid">
+      <div class="about-art reveal">
+        <div class="ring" aria-hidden="true"></div><div class="ring r2" aria-hidden="true"></div><div class="ring r3" aria-hidden="true"></div>
+        <img src="assets/img/sobre.jpg" alt="Dra. Débora Cardoso de braços cruzados, com blazer branco nos ombros" loading="lazy">
+        <p>O sorriso faz parte do rosto. O cuidado também.</p>
+      </div>
+      <div class="about-text reveal">
+        <p class="kicker"><svg aria-hidden="true"><use href="#star"/></svg>Sobre a Dra. Débora</p>
+        <h2>Um olhar que une <em>dentes e face</em></h2>
+        <p style="margin-top:1.5rem">A Dra. Débora Cardoso é cirurgiã-dentista e trabalha com Estética Orofacial Integrada: em vez de tratar cada detalhe isoladamente, ela avalia sorriso, lábios e proporções do rosto em conjunto.</p>
+        <p>Cada plano começa por uma conversa sobre o que incomoda você e o que você quer preservar. A partir daí, os procedimentos são escolhidos para realçar, com equilíbrio, os traços que já são seus.</p>
+        <div class="creds">
+          <div><strong>CRO-RJ 58914</strong><span>Registro profissional</span></div>
+          <div><strong>Harmonização Orofacial</strong><span>Pós-graduanda pelo IOA</span></div>
+          <div><strong>Sorriso e face</strong><span>Planejamento integrado</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRATAMENTOS -->
+  <section id="tratamentos">
+    <div class="wrap">
+      <div class="head-row reveal">
+        <div>
+          <p class="kicker"><svg aria-hidden="true"><use href="#star"/></svg>Tratamentos</p>
+          <h2>Cuidado para cada <em>parte do seu sorriso</em></h2>
+        </div>
+        <p class="lead">Procedimentos indicados após avaliação, sempre pensando no conjunto do rosto.</p>
+      </div>
+      <div class="cards">
+        <a class="card reveal" href="#objetivo" data-tab="0">
+          <div class="card-art"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" aria-hidden="true"><path d="M8 24c4-6 10-9 16-6 6-3 12 0 16 6-4 7-10 10-16 10S12 31 8 24z"/><path d="M8 24c6 2 11 2 16 0 5 2 10 2 16 0"/></svg><img src="assets/img/labios.jpg" alt="Lábios após preenchimento labial" loading="lazy" style="object-position:50% 45%"></div>
+          <div class="card-body"><h3>Lábios</h3><p>Preenchimento com ácido hialurônico para contorno, hidratação e volume na medida certa.</p><span class="more">Como funciona</span></div>
+        </a>
+        <a class="card reveal" href="#objetivo" data-tab="1">
+          <div class="card-art"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" aria-hidden="true"><path d="M10 18c5-4 10-4 14 0 4-4 9-4 14 0"/><path d="M14 28c3 2 6 3 10 3s7-1 10-3"/><circle cx="24" cy="24" r="19"/></svg><img src="assets/img/botox.jpg" alt="Testa antes e depois da toxina botulínica" loading="lazy" style="object-position:50% 50%"></div>
+          <div class="card-body"><h3>Expressão</h3><p>Toxina botulínica para suavizar linhas de expressão sem tirar a naturalidade do rosto.</p><span class="more">Como funciona</span></div>
+        </a>
+        <a class="card reveal" href="#objetivo" data-tab="2">
+          <div class="card-art"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" aria-hidden="true"><path d="M24 5c-9 0-15 7-15 17 0 11 7 21 15 21s15-10 15-21C39 12 33 5 24 5z"/><path d="M15 30c3 4 6 6 9 6s6-2 9-6"/></svg><img src="assets/img/harmonizacao.jpg" alt="Paciente após harmonização" loading="lazy" style="object-position:50% 40%"></div>
+          <div class="card-body"><h3>Harmonização</h3><p>Planejamento orofacial para equilibrar proporções e valorizar os traços de cada rosto.</p><span class="more">Como funciona</span></div>
+        </a>
+        <a class="card reveal" href="#objetivo" data-tab="3">
+          <div class="card-art"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" aria-hidden="true"><path d="M14 8c-5 0-7 5-6 11 1 5 2 9 3 15 1 5 5 6 6 1l2-9c1-3 4-3 5 0l2 9c1 5 5 4 6-1 1-6 2-10 3-15 1-6-1-11-6-11-3 0-5 2-8 2s-4-2-7-2z"/></svg><img src="assets/img/sorriso.jpg" alt="Paciente e filha sorrindo no consultório" loading="lazy" style="object-position:50% 55%"></div>
+          <div class="card-body"><h3>Sorriso e saúde</h3><p>Clareamento dental e odontologia clínica para adultos e crianças, com a saúde bucal como base da estética.</p><span class="more">Como funciona</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- OBJETIVO (abas) -->
+  <section class="alt" id="objetivo">
+    <div class="wrap">
+      <div class="center reveal">
+        <p class="kicker"><svg aria-hidden="true"><use href="#star"/></svg>Para você</p>
+        <h2>O que você quer <em>cuidar hoje?</em></h2>
+        <p class="lead" style="margin-top:1rem">Escolha uma área e veja como é o atendimento.</p>
+      </div>
+      <div class="tabs reveal" role="tablist" aria-label="Áreas de cuidado">
+        <span class="tab-indicator" aria-hidden="true"></span>
+        <button class="tab" role="tab" id="tab-0" aria-controls="painel" aria-selected="true">Lábios</button>
+        <button class="tab" role="tab" id="tab-1" aria-controls="painel" aria-selected="false" tabindex="-1">Expressão</button>
+        <button class="tab" role="tab" id="tab-2" aria-controls="painel" aria-selected="false" tabindex="-1">Harmonização</button>
+        <button class="tab" role="tab" id="tab-3" aria-controls="painel" aria-selected="false" tabindex="-1">Sorriso</button>
+      </div>
+      <div class="panel reveal" id="painel" role="tabpanel" aria-labelledby="tab-0">
+        <div class="panel-art"><div class="halo" aria-hidden="true"></div><img id="p-img" src="" alt=""></div>
+        <div class="panel-body" id="p-body">
+          <h3 id="p-title"></h3>
+          <p id="p-text"></p>
+          <ul class="panel-list" id="p-tags"></ul>
+          <ol class="panel-steps" id="p-steps"></ol>
+          <a class="btn btn-ink js-wa" id="p-cta" href="#"><svg aria-hidden="true"><use href="#wa"/></svg><span></span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANTES E DEPOIS -->
+  <section id="resultados">
+    <div class="wrap ba-grid">
+      <div class="reveal">
+        <p class="kicker"><svg aria-hidden="true"><use href="#star"/></svg>Resultados</p>
+        <h2>Mudanças que <em>respeitam quem você é</em></h2>
+        <p class="lead" style="margin-top:1.2rem">Arraste para comparar. A paciente se incomodava com o perfil por falta de projeção do queixo. Com o preenchimento de mento planejado, o perfil ficou mais alinhado e harmônico, com resultado natural.</p>
+        <p class="fine">Imagens publicadas com autorização das pacientes. Resultados variam de pessoa para pessoa.</p>
+      </div>
+      <div class="ba reveal" id="ba">
+        <div class="ba-layer ba-before"><span>Foto antes</span><img src="assets/img/mento-antes.jpg" alt="Perfil antes do preenchimento de mento" loading="lazy"></div>
+        <div class="ba-layer ba-after"><span>Foto depois</span><img src="assets/img/mento-depois.jpg" alt="Perfil depois do preenchimento de mento" loading="lazy"></div>
+        <span class="ba-tag l">Antes</span><span class="ba-tag r">Depois</span>
+        <input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois">
+        <div class="ba-handle" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section class="alt" id="depoimentos">
+    <div class="wrap">
+      <div class="head-row reveal" style="margin-bottom:0">
+        <div>
+          <p class="kicker"><svg aria-hidden="true"><use href="#star"/></svg>Depoimentos</p>
+          <h2>O que as pacientes <em>contam depois</em></h2>
+        </div>
+        <p class="lead">Mensagens que as pacientes compartilharam no Instagram depois do atendimento.</p>
+      </div>
+      <div class="fb-row"><figure class="fb reveal"><img src="assets/img/depoimento-1.jpg" alt="Depoimento de paciente compartilhado no Instagram" loading="lazy"></figure><figure class="fb reveal"><img src="assets/img/depoimento-2.jpg" alt="Depoimento de paciente compartilhado no Instagram" loading="lazy"></figure><figure class="fb reveal"><img src="assets/img/depoimento-3.jpg" alt="Depoimento de paciente compartilhado no Instagram" loading="lazy"></figure><figure class="fb reveal"><img src="assets/img/depoimento-4.jpg" alt="Depoimento de paciente compartilhado no Instagram" loading="lazy"></figure></div>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section id="como-funciona">
+    <div class="wrap process-grid">
+      <div class="sticky reveal">
+        <p class="kicker"><svg aria-hidden="true"><use href="#star"/></svg>Como funciona</p>
+        <h2>Do primeiro contato <em>ao retorno</em></h2>
+        <p class="lead" style="margin-top:1.2rem">Cada etapa é explicada antes de acontecer, para você decidir com calma.</p>
+        <a class="btn btn-ink js-wa" style="margin-top:2rem" href="#" data-msg="Olá, Dra. Débora! Quero entender como funciona a avaliação.">Quero agendar a avaliação</a>
+      </div>
+      <ol class="steps" id="steps">
+        <span class="progress" aria-hidden="true"></span>
+        <li><span class="step-n">1</span><div><h3>Avaliação</h3><p>Conversa sobre suas queixas e expectativas e análise do sorriso e da face em conjunto.</p></div></li>
+        <li><span class="step-n">2</span><div><h3>Plano integrado</h3><p>Você recebe a indicação dos procedimentos, a ordem ideal e o que esperar de cada um.</p></div></li>
+        <li><span class="step-n">3</span><div><h3>Procedimento</h3><p>Realizado em consultório, com técnica cuidadosa e foco no conforto durante todo o atendimento.</p></div></li>
+        <li><span class="step-n">4</span><div><h3>Retorno</h3><p>Acompanhamento do resultado e ajustes, se necessário, para chegar ao equilíbrio planejado.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAIS -->
+  <section class="band" id="diferenciais">
+    <div class="band-orbit" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="reveal">
+        <p class="kicker"><svg aria-hidden="true"><use href="#star"/></svg>Diferenciais</p>
+        <h2>O que guia <em>cada atendimento</em></h2>
+      </div>
+      <ul class="diffs">
+        <li class="reveal"><svg aria-hidden="true"><use href="#star"/></svg><div><strong>Sorriso e face avaliados juntos</strong><span>O plano considera dentes, lábios e proporções do rosto ao mesmo tempo.</span></div></li>
+        <li class="reveal"><svg aria-hidden="true"><use href="#star"/></svg><div><strong>Naturalidade como critério</strong><span>Realçar seus traços, sem padronizar rostos.</span></div></li>
+        <li class="reveal"><svg aria-hidden="true"><use href="#star"/></svg><div><strong>Formação em harmonização orofacial</strong><span>Pós-graduação em andamento no IOA.</span></div></li>
+        <li class="reveal"><svg aria-hidden="true"><use href="#star"/></svg><div><strong>Explicação clara antes de tudo</strong><span>Você sabe o que será feito, por quê e o que esperar.</span></div></li>
+      </ul>
+      <div class="band-quote reveal">
+        <p>Você não precisa esperar uma data especial para se sentir bem com o seu sorriso.</p>
+        <a class="btn btn-ink js-wa" href="#" data-msg="Olá, Dra. Débora! Gostaria de conversar sobre um tratamento.">Falar com a Dra. Débora</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="duvidas">
+    <div class="wrap faq-grid">
+      <div class="reveal">
+        <p class="kicker"><svg aria-hidden="true"><use href="#star"/></svg>Dúvidas</p>
+        <h2>Perguntas <em>frequentes</em></h2>
+        <p class="lead" style="margin-top:1.2rem">Ficou outra dúvida? Pergunte pelo WhatsApp.</p>
+      </div>
+      <div class="faq reveal">
+        <details><summary>Dentista pode fazer harmonização orofacial?<span class="plus"><svg viewBox="0 0 14 14" stroke="currentColor" fill="none" aria-hidden="true"><path d="M7 1v12M1 7h12"/></svg></span></summary><div class="answer"><p>Sim. A harmonização orofacial é reconhecida pelo Conselho Federal de Odontologia como especialidade, e o cirurgião-dentista conhece em detalhe a anatomia da boca e da face.</p></div></details>
+        <details><summary>O preenchimento labial fica artificial?<span class="plus"><svg viewBox="0 0 14 14" stroke="currentColor" fill="none" aria-hidden="true"><path d="M7 1v12M1 7h12"/></svg></span></summary><div class="answer"><p>O volume é definido na avaliação, de acordo com o formato dos seus lábios e do seu rosto. A proposta é contorno e hidratação proporcionais, não lábios padronizados.</p></div></details>
+        <details><summary>Quanto tempo duram os resultados?<span class="plus"><svg viewBox="0 0 14 14" stroke="currentColor" fill="none" aria-hidden="true"><path d="M7 1v12M1 7h12"/></svg></span></summary><div class="answer"><p>Depende do procedimento e de cada organismo. Em geral, a toxina botulínica dura alguns meses e o ácido hialurônico costuma durar mais. Na avaliação você recebe a estimativa para o seu caso.</p></div></details>
+        <details><summary>Os procedimentos doem?<span class="plus"><svg viewBox="0 0 14 14" stroke="currentColor" fill="none" aria-hidden="true"><path d="M7 1v12M1 7h12"/></svg></span></summary><div class="answer"><p>O desconforto costuma ser leve. Quando indicado, são usados anestésicos para deixar o procedimento mais confortável.</p></div></details>
+        <details><summary>Vocês atendem crianças?<span class="plus"><svg viewBox="0 0 14 14" stroke="currentColor" fill="none" aria-hidden="true"><path d="M7 1v12M1 7h12"/></svg></span></summary><div class="answer"><p>Sim, há atendimento odontológico infantil. Fale pelo WhatsApp para saber os horários disponíveis.</p></div></details>
+        <details><summary>Onde é o atendimento?<span class="plus"><svg viewBox="0 0 14 14" stroke="currentColor" fill="none" aria-hidden="true"><path d="M7 1v12M1 7h12"/></svg></span></summary><div class="answer"><p>No consultório da Dra. Débora, na Ilha do Governador (RJ), e, para harmonização orofacial, também em Icaraí (Niterói), no consultório da @dralaramonteiro. Confirme o local ao agendar.</p></div></details>
+        <details><summary>Como faço para agendar?<span class="plus"><svg viewBox="0 0 14 14" stroke="currentColor" fill="none" aria-hidden="true"><path d="M7 1v12M1 7h12"/></svg></span></summary><div class="answer"><p>Pelo botão de WhatsApp desta página. Você recebe os horários disponíveis e as orientações para a primeira avaliação.</p></div></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="alt cta">
+    <span class="sparkle s1" aria-hidden="true"><svg><use href="#star"/></svg></span>
+    <span class="sparkle s3" aria-hidden="true"><svg><use href="#star"/></svg></span>
+    <div class="wrap reveal">
+      <h2>Seu próximo sorriso começa <em>com uma conversa.</em></h2>
+      <p class="lead">Envie uma mensagem para conhecer os horários e entender qual tratamento combina com você.</p>
+      <a class="btn btn-ink js-wa" href="#" data-msg="Olá, Dra. Débora! Gostaria de agendar uma avaliação."><svg aria-hidden="true"><use href="#wa"/></svg>Agendar pelo WhatsApp</a>
+      <p class="fine">Ou acompanhe o dia a dia no Instagram <a href="https://www.instagram.com/dra.deboracardoso/" target="_blank" rel="noopener">@dra.deboracardoso</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="ano"></span> Dra. Débora Cardoso · Cirurgiã-dentista · CRO-RJ 58914</span>
+    <span>[ENDEREÇO DO CONSULTÓRIO], Ilha do Governador, RJ · Harmonização também em Icaraí, Niterói</span>
+    <a href="https://www.instagram.com/dra.deboracardoso/" target="_blank" rel="noopener">Instagram</a>
+  </div>
+</footer>
+
+<a class="wa-float js-wa" href="#" data-msg="Olá, Dra. Débora! Vim pelo site e gostaria de mais informações." aria-label="Falar pelo WhatsApp">
+  <svg aria-hidden="true"><use href="#wa"/></svg><span>Falar pelo WhatsApp</span>
+</a>
+
+<script>
+(function(){
+  // ⚠️ Troque pelo número real (DDI + DDD + número, só dígitos)
+  var WHATSAPP = "5521900000000";
+  var waUrl = function(msg){ return "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(msg || "Olá, Dra. Débora!"); };
+
+  function bindWa(root){
+    (root || document).querySelectorAll(".js-wa").forEach(function(a){
+      a.href = waUrl(a.dataset.msg);
+      a.target = "_blank"; a.rel = "noopener";
+    });
+  }
+  bindWa();
+
+  document.getElementById("ano").textContent = new Date().getFullYear();
+
+  // Header border + mobile menu
+  var header = document.getElementById("topo");
+  addEventListener("scroll", function(){ header.classList.toggle("scrolled", scrollY > 10); }, {passive:true});
+  var menuBtn = document.querySelector(".menu-btn"), menu = document.getElementById("menu");
+  menuBtn.addEventListener("click", function(){
+    var open = menu.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", open);
+  });
+  menu.querySelectorAll("a").forEach(function(a){ a.addEventListener("click", function(){ menu.classList.remove("open"); menuBtn.setAttribute("aria-expanded", "false"); }); });
+
+  // Reveal on scroll
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } });
+  }, {threshold:.15, rootMargin:"0px 0px -40px 0px"});
+  document.querySelectorAll(".reveal").forEach(function(el, i){
+    el.style.transitionDelay = (el.parentElement.classList.contains("cards") || el.parentElement.classList.contains("diffs")) ? ((i % 4) * 0.08) + "s" : "0s";
+    io.observe(el);
+  });
+
+  // Tabs
+  var DATA = [
+    { title:"Lábios com contorno e hidratação", text:"Para quem quer lábios mais definidos, hidratados ou com um pouco mais de volume, mantendo a proporção com o restante do rosto.",
+      tags:["Contorno","Hidratação","Volume sob medida","Simetria"],
+      steps:[["Na avaliação","analisamos formato, proporção e o resultado que você imagina."],["No procedimento","o ácido hialurônico é aplicado em pontos planejados, com foco no conforto."],["No retorno","conferimos o resultado e fazemos ajustes, se necessário."]],
+      cta:"Quero cuidar dos lábios", icon:'<path d="M8 24c4-6 10-9 16-6 6-3 12 0 16 6-4 7-10 10-16 10S12 31 8 24z"/><path d="M8 24c6 2 11 2 16 0 5 2 10 2 16 0"/>' },
+    { title:"Expressão mais leve", text:"Para suavizar linhas da testa, entre as sobrancelhas e ao redor dos olhos, sem congelar a expressão.",
+      tags:["Testa","Glabela","Pés de galinha","Aspecto descansado"],
+      steps:[["Na avaliação","observamos como seus músculos se movimentam ao falar e sorrir."],["No procedimento","a toxina botulínica é aplicada em doses planejadas para o seu rosto."],["No retorno","avaliamos o efeito e o equilíbrio entre os lados."]],
+      cta:"Quero suavizar a expressão", icon:'<path d="M10 18c5-4 10-4 14 0 4-4 9-4 14 0"/><path d="M14 28c3 2 6 3 10 3s7-1 10-3"/><circle cx="24" cy="24" r="19"/>' },
+    { title:"Harmonização do rosto", text:"Para quem quer equilibrar proporções e realçar traços, com um plano que considera a face inteira e não um ponto isolado.",
+      tags:["Proporções","Contorno facial","Planejamento por etapas","Resultado natural"],
+      steps:[["Na avaliação","fazemos a análise facial e entendemos suas prioridades."],["No plano","definimos quais procedimentos fazer e em que ordem."],["No acompanhamento","cada etapa é revista antes da próxima."]],
+      cta:"Quero um plano de harmonização", icon:'<path d="M24 5c-9 0-15 7-15 17 0 11 7 21 15 21s15-10 15-21C39 12 33 5 24 5z"/><path d="M15 30c3 4 6 6 9 6s6-2 9-6"/>' },
+    { title:"Sorriso saudável", text:"Para clarear os dentes e cuidar da saúde bucal de adultos e crianças, que é a base de qualquer tratamento estético.",
+      tags:["Clareamento dental","Avaliação clínica","Prevenção","Atendimento infantil"],
+      steps:[["Na consulta","fazemos o exame clínico e conversamos sobre suas queixas."],["No plano","você recebe as indicações em ordem de prioridade."],["No acompanhamento","retornos periódicos mantêm o sorriso saudável."]],
+      cta:"Quero cuidar do meu sorriso", icon:'<path d="M14 8c-5 0-7 5-6 11 1 5 2 9 3 15 1 5 5 6 6 1l2-9c1-3 4-3 5 0l2 9c1 5 5 4 6-1 1-6 2-10 3-15 1-6-1-11-6-11-3 0-5 2-8 2s-4-2-7-2z"/>' }
+  ];
+  var tabs = Array.prototype.slice.call(document.querySelectorAll(".tab"));
+  var indicator = document.querySelector(".tab-indicator");
+  var panel = document.getElementById("painel"), body = document.getElementById("p-body");
+
+  function moveIndicator(btn){
+    indicator.style.width = btn.offsetWidth + "px";
+    indicator.style.transform = "translateX(" + (btn.offsetLeft - indicator.parentElement.clientLeft - 6.4) + "px)";
+  }
+  function show(i, focus){
+    var d = DATA[i];
+    tabs.forEach(function(t, k){
+      var on = k === i;
+      t.setAttribute("aria-selected", on); t.tabIndex = on ? 0 : -1;
+    });
+    panel.setAttribute("aria-labelledby", "tab-" + i);
+    document.getElementById("p-title").textContent = d.title;
+    document.getElementById("p-text").textContent = d.text;
+    document.getElementById("p-tags").innerHTML = d.tags.map(function(t){ return "<li>" + t + "</li>"; }).join("");
+    document.getElementById("p-steps").innerHTML = d.steps.map(function(s){ return "<li><span></span><span><b>" + s[0] + "</b>, " + s[1] + "</span></li>"; }).join("");
+    var cardImg = document.querySelectorAll(".card-art img")[i], pimg = document.getElementById("p-img");
+    if (cardImg) { pimg.src = cardImg.src; pimg.alt = cardImg.alt; pimg.style.objectPosition = cardImg.style.objectPosition; pimg.classList.remove("swap"); void pimg.offsetWidth; pimg.classList.add("swap"); }
+    var cta = document.getElementById("p-cta");
+    cta.querySelector("span").textContent = d.cta;
+    cta.dataset.msg = "Olá, Dra. Débora! " + d.cta + ".";
+    bindWa(panel);
+    body.classList.remove("swap"); void body.offsetWidth; body.classList.add("swap");
+    moveIndicator(tabs[i]);
+    if(focus) tabs[i].focus();
+  }
+  tabs.forEach(function(t, i){
+    t.addEventListener("click", function(){ show(i); });
+    t.addEventListener("keydown", function(e){
+      var cur = tabs.indexOf(document.activeElement);
+      if(e.key === "ArrowRight"){ e.preventDefault(); show((cur + 1) % tabs.length, true); }
+      if(e.key === "ArrowLeft"){ e.preventDefault(); show((cur - 1 + tabs.length) % tabs.length, true); }
+    });
+  });
+  document.querySelectorAll(".card[data-tab]").forEach(function(c){
+    c.addEventListener("click", function(){ show(+c.dataset.tab); });
+  });
+  addEventListener("resize", function(){ moveIndicator(tabs[tabs.findIndex(function(t){ return t.getAttribute("aria-selected") === "true"; })]); });
+  show(0);
+  if(document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ show(tabs.findIndex(function(t){ return t.getAttribute("aria-selected") === "true"; })); });
+
+  // Antes/depois
+  var ba = document.getElementById("ba"), range = ba.querySelector("input");
+  range.addEventListener("input", function(){ ba.style.setProperty("--pos", range.value + "%"); });
+
+  // Linha de progresso do passo a passo
+  var steps = document.getElementById("steps"), prog = steps.querySelector(".progress"), items = steps.querySelectorAll("li");
+  function onScroll(){
+    var r = steps.getBoundingClientRect(), mid = innerHeight * .55;
+    var total = r.height - 56;
+    var h = Math.max(0, Math.min(total, mid - r.top - 28));
+    prog.style.height = h + "px";
+    items.forEach(function(li){ li.classList.toggle("active", li.getBoundingClientRect().top + 28 < mid); });
+  }
+  addEventListener("scroll", onScroll, {passive:true}); onScroll();
+})();
+</script>
+</body>
+</html>
